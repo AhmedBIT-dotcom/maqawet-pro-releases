@@ -1,0 +1,1010 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مقوت برو (Maqawet Pro) — تحميل التطبيق الرسمي للأندرويد</title>
+  <meta name="description" content="ودّع الدفاتر الورقية وأخطاء الحسابات! أدر مبيعاتك ومشترياتك، وتابع ديون العملاء والموردين وأرباحك اليومية من جوالك بدون إنترنت." />
+  <meta name="theme-color" content="#2E5A44" />
+
+  <!-- بطاقة المعاينة عند مشاركة الرابط على واتساب -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="مقوت برو — رفيقك الذكي لإدارة السوق والحسابات" />
+  <meta property="og:description" content="حمّل أحدث نسخة من تطبيق مقوت برو للأندرويد. يعمل بدون إنترنت 100% مع تقارير وكشوفات PDF فورية." />
+  <meta property="og:image" content="https://ahmedbit-dotcom.github.io/maqawet-pro-releases/images/app_logo.png" />
+
+  <link rel="icon" type="image/png" href="images/app_logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg: #f6faf7;
+      --card: #ffffff;
+      --text: #141c19;
+      --muted: #5a6b62;
+      --border: #e1eae4;
+      --primary: #2e5a44;
+      --primary-hover: #3b7156;
+      --primary-soft: #eaf3ed;
+      --accent: #10b981;
+      --shadow: 0 10px 30px rgba(20, 28, 25, 0.06);
+      --radius: 22px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Cairo', 'Segoe UI', Tahoma, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 20px 16px 48px;
+    }
+
+    /* الهيدر */
+    .navbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 12px 18px;
+      margin-bottom: 24px;
+      box-shadow: 0 4px 18px rgba(20, 28, 25, 0.03);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand img {
+      width: 46px;
+      height: 46px;
+      border-radius: 13px;
+      border: 1px solid var(--border);
+      object-fit: cover;
+    }
+
+    .brand-title {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 1.08rem;
+      font-weight: 800;
+    }
+
+    .brand-badge {
+      background: var(--primary-soft);
+      color: var(--primary);
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 8px;
+    }
+
+    .brand-sub {
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      border-radius: 14px;
+      font-family: inherit;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      border: 1px solid transparent;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #ffffff;
+      padding: 11px 20px;
+      font-size: 0.92rem;
+      box-shadow: 0 8px 20px rgba(46, 90, 68, 0.22);
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-hover);
+      transform: translateY(-1px);
+    }
+
+    .btn-lg {
+      padding: 14px 26px;
+      font-size: 1rem;
+      border-radius: 16px;
+    }
+
+    .btn-outline {
+      background: var(--card);
+      color: var(--text);
+      border-color: var(--border);
+      padding: 11px 18px;
+      font-size: 0.88rem;
+    }
+
+    .btn-outline:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .btn-whatsapp {
+      background: #e9fbf0;
+      color: #137a3d;
+      border-color: #bfead0;
+      padding: 14px 22px;
+      font-size: 0.96rem;
+      border-radius: 16px;
+    }
+
+    .btn-whatsapp:hover {
+      background: #dcf7e6;
+    }
+
+    /* القسم الرئيسي */
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 28px;
+      margin-bottom: 24px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.9fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--primary-soft);
+      color: var(--primary);
+      border: 1px solid #cfe3d5;
+      padding: 5px 14px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.65rem, 3.6vw, 2.45rem);
+      font-weight: 800;
+      line-height: 1.35;
+      margin-bottom: 14px;
+    }
+
+    .hero h1 span {
+      color: var(--primary);
+    }
+
+    .hero-desc {
+      color: var(--muted);
+      font-size: 1.02rem;
+      margin-bottom: 22px;
+    }
+
+    .hero-cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .release-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 16px;
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+
+    .release-meta strong {
+      color: var(--text);
+    }
+
+    /* إطار الجوال الحقيقي */
+    .phone-frame {
+      max-width: 270px;
+      margin: 0 auto;
+      background: #141c19;
+      border-radius: 34px;
+      padding: 10px;
+      box-shadow: 0 20px 45px rgba(20, 28, 25, 0.22);
+      border: 2px solid #2b3831;
+    }
+
+    .phone-screen {
+      background: #ffffff;
+      border-radius: 25px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .phone-screen img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    /* شريط الإحصائيات السريعة */
+    .highlights {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+
+    .highlight-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 18px 14px;
+      text-align: center;
+    }
+
+    .highlight-box .val {
+      color: var(--primary);
+      font-size: 1.08rem;
+      font-weight: 800;
+    }
+
+    .highlight-box .lbl {
+      color: var(--muted);
+      font-size: 0.82rem;
+      margin-top: 4px;
+    }
+
+    /* العناوين */
+    .section-head {
+      margin-bottom: 20px;
+    }
+
+    .section-head h2 {
+      font-size: 1.45rem;
+      font-weight: 800;
+    }
+
+    .section-head p {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-top: 4px;
+    }
+
+    /* معرض صور التطبيق */
+    .screens-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+      align-items: start;
+    }
+
+    .screen-item {
+      text-align: center;
+    }
+
+    .screen-item .phone-frame {
+      max-width: 245px;
+      transition: transform 0.25s ease;
+    }
+
+    .screen-item:hover .phone-frame {
+      transform: translateY(-4px);
+    }
+
+    .screen-caption {
+      margin-top: 12px;
+    }
+
+    .screen-caption h3 {
+      font-size: 0.98rem;
+      font-weight: 800;
+      color: var(--text);
+    }
+
+    .screen-caption p {
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    /* المزايا */
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .feature-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 18px;
+    }
+
+    .feature-num {
+      display: inline-block;
+      background: var(--primary-soft);
+      color: var(--primary);
+      font-size: 0.78rem;
+      font-weight: 800;
+      padding: 3px 10px;
+      border-radius: 10px;
+      margin-bottom: 10px;
+    }
+
+    .feature-card h3 {
+      font-size: 0.98rem;
+      font-weight: 800;
+      margin-bottom: 6px;
+    }
+
+    .feature-card p {
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    /* التبويبات */
+    .tabs-bar {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 6px;
+      margin-bottom: 14px;
+    }
+
+    .tab-btn {
+      white-space: nowrap;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--muted);
+      padding: 9px 16px;
+      border-radius: 12px;
+      font-family: inherit;
+      font-size: 0.86rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    .tab-btn.active {
+      background: var(--primary);
+      color: #ffffff;
+      border-color: var(--primary);
+    }
+
+    .tab-panel {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 20px;
+    }
+
+    .tab-panel h3 {
+      color: var(--primary);
+      font-size: 1.05rem;
+      font-weight: 800;
+      margin-bottom: 6px;
+    }
+
+    .tab-panel p {
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    /* خطوات التثبيت */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .step-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 18px;
+    }
+
+    .step-num {
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: var(--primary);
+      margin-bottom: 6px;
+    }
+
+    .step-card h3 {
+      font-size: 0.96rem;
+      font-weight: 800;
+      margin-bottom: 4px;
+    }
+
+    .step-card p {
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+
+    /* التذييل */
+    .footer-card {
+      text-align: center;
+      padding: 30px 20px;
+    }
+
+    .footer-card h2 {
+      font-size: 1.3rem;
+      font-weight: 800;
+      margin-bottom: 6px;
+    }
+
+    .footer-card p {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-bottom: 18px;
+    }
+
+    .footer-bottom {
+      margin-top: 22px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    .stats-link {
+      color: var(--primary);
+      font-weight: 700;
+      cursor: pointer;
+      background: none;
+      border: none;
+      font-family: inherit;
+      font-size: 0.8rem;
+    }
+
+    /* نافذة إحصائيات التحميل للمالك */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(20, 28, 25, 0.55);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 50;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      max-width: 560px;
+      width: 100%;
+      padding: 22px;
+      max-height: 85vh;
+      overflow-y: auto;
+      box-shadow: 0 25px 50px rgba(0, 0, 0, 0.25);
+    }
+
+    .modal-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 14px;
+    }
+
+    .modal-head h3 {
+      font-size: 1.08rem;
+      font-weight: 800;
+    }
+
+    .close-btn {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      width: 34px;
+      height: 34px;
+      font-size: 1.1rem;
+      cursor: pointer;
+    }
+
+    .stats-summary {
+      background: var(--primary-soft);
+      border: 1px solid #cfe3d5;
+      border-radius: 14px;
+      padding: 12px 16px;
+      margin-bottom: 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.92rem;
+    }
+
+    .stats-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      margin-bottom: 8px;
+      font-size: 0.85rem;
+    }
+
+    /* التجاوب مع الجوال */
+    @media (max-width: 860px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+      .hero-cta,
+      .release-meta {
+        justify-content: center;
+      }
+      .highlights {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .screens-grid,
+      .features-grid,
+      .steps-grid {
+        grid-template-columns: 1fr;
+      }
+      .card {
+        padding: 20px 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <!-- الهيدر -->
+    <header class="navbar">
+      <div class="brand">
+        <img src="images/app_logo.png" alt="شعار مقوت برو" />
+        <div>
+          <div class="brand-title">
+            <span>مقوت برو</span>
+            <span class="brand-badge">Maqawet Pro</span>
+          </div>
+          <div class="brand-sub">نظام إدارة المبيعات والحسابات</div>
+        </div>
+      </div>
+
+      <div class="nav-actions">
+        <a href="#install-steps" class="btn btn-outline">طريقة التثبيت</a>
+        <a id="nav-download-btn" href="https://github.com/AhmedBIT-dotcom/maqawet-pro-releases/releases/latest" class="btn btn-primary">
+          تحميل التطبيق
+        </a>
+      </div>
+    </header>
+
+    <!-- الواجهة الرئيسية -->
+    <section class="card hero">
+      <div class="hero-grid">
+        <div>
+          <div class="pill">
+            <span id="hero-version-pill">أحدث إصدار للأندرويد</span>
+            <span>•</span>
+            <span>يعمل بدون إنترنت 100%</span>
+          </div>
+
+          <h1>
+            أدر سوقك وحساباتك بدقة المحترفين... <span>وفي ثوانٍ!</span>
+          </h1>
+
+          <p class="hero-desc">
+            ودّع الدفاتر الورقية، ضياع الفواتير، وأخطاء الحسابات اليومية.
+            مع <strong>مقوت برو</strong> سجّل مبيعاتك ومشترياتك، وتابع ديون العملاء والموردين وصافي أرباحك من جوالك بكل سرعة وأمان — دون الحاجة لاتصال بالإنترنت.
+          </p>
+
+          <div class="hero-cta">
+            <a id="hero-download-btn" href="https://github.com/AhmedBIT-dotcom/maqawet-pro-releases/releases/latest" class="btn btn-primary btn-lg">
+              <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.3">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5m0 0l5-5m-5 5V3" />
+              </svg>
+              <span id="hero-download-label">تحميل للأندرويد (APK)</span>
+            </a>
+
+            <a href="https://wa.me/967712785191?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%20%D9%85%D9%82%D9%88%D8%AA%20%D8%A8%D8%B1%D9%88"
+               target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+              <span>تواصل / طلب تفعيل (واتساب)</span>
+            </a>
+          </div>
+
+          <div class="release-meta">
+            <span>الإصدار: <strong id="meta-version">v2.0.0</strong></span>
+            <span>•</span>
+            <span>الحجم: <strong id="meta-size">جاري التحقق...</strong></span>
+            <span>•</span>
+            <span>التوافق: <strong>Android 6.0+</strong></span>
+            <span id="meta-downloads-wrap" style="display:none;">• التحميلات: <strong id="meta-downloads">0</strong></span>
+          </div>
+        </div>
+
+        <div>
+          <div class="phone-frame">
+            <div class="phone-screen">
+              <img src="images/screen_home.jpg" alt="الشاشة الرئيسية لتطبيق مقوت برو" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- شريط المزايا السريعة -->
+    <section class="highlights">
+      <div class="highlight-box">
+        <div class="val">ثوانٍ معدودة</div>
+        <div class="lbl">لتسجيل البيع أو السداد</div>
+      </div>
+      <div class="highlight-box">
+        <div class="val">بدون إنترنت</div>
+        <div class="lbl">يعمل في أي سوق ومكان</div>
+      </div>
+      <div class="highlight-box">
+        <div class="val">تقارير PDF</div>
+        <div class="lbl">كشوفات جاهزة للطباعة والمشاركة</div>
+      </div>
+      <div class="highlight-box">
+        <div class="val">نسخ احتياطي</div>
+        <div class="lbl">حفظ واستعادة بياناتك بأمان</div>
+      </div>
+    </section>
+
+    <!-- معرض شاشات من داخل التطبيق -->
+    <section class="card">
+      <div class="section-head">
+        <h2>شاهد التطبيق من الداخل</h2>
+        <p>تصميم عربي واضح ومريح للعين، صُمم خصيصاً لسرعة العمل اليومي في السوق</p>
+      </div>
+
+      <div class="screens-grid">
+        <div class="screen-item">
+          <div class="phone-frame">
+            <div class="phone-screen">
+              <img src="images/screen_home.jpg" alt="الشاشة الرئيسية والعمليات السريعة" loading="lazy" />
+            </div>
+          </div>
+          <div class="screen-caption">
+            <h3>الشاشة الرئيسية</h3>
+            <p>صافي اليوم، المبيعات والمحصّل، وأزرار العمليات السريعة بضغطة واحدة.</p>
+          </div>
+        </div>
+
+        <div class="screen-item">
+          <div class="phone-frame">
+            <div class="phone-screen">
+              <img src="images/screen_sale.jpg" alt="شاشة تسجيل البيع" loading="lazy" />
+            </div>
+          </div>
+          <div class="screen-caption">
+            <h3>تسجيل البيع السريع</h3>
+            <p>اختيار المورد، النوع، الوزن بالكيلو أو الجرام، والدفع نقداً أو ديناً أو مختلطاً.</p>
+          </div>
+        </div>
+
+        <div class="screen-item">
+          <div class="phone-frame">
+            <div class="phone-screen">
+              <img src="images/screen_reports.jpg" alt="شاشة التقارير والوضع المالي" loading="lazy" />
+            </div>
+          </div>
+          <div class="screen-caption">
+            <h3>التقارير والوضع المالي</h3>
+            <p>صافي الربح التقديري، الكاش الفعلي، ما لنا وما علينا، وتصدير فوري لملف PDF.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- لماذا مقوت برو -->
+    <section class="card">
+      <div class="section-head">
+        <h2>لماذا يختار التجار «مقوت برو»؟</h2>
+        <p>كل ما تحتاجه لإدارة عملك اليومي في تطبيق واحد خفيف وسريع</p>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card">
+          <span class="feature-num">01</span>
+          <h3>سرعة فائقة وقت الزحمة</h3>
+          <p>اختصارات مباشرة للبيع، الشراء، السداد، والمصروفات من الشاشة الرئيسية لتنجز عملك في لحظات.</p>
+        </div>
+
+        <div class="feature-card">
+          <span class="feature-num">02</span>
+          <h3>ضبط كامل للديون والآجل</h3>
+          <p>ملف مستقل لكل عميل ومورد يعرض الرصيد المتبقي وسجل السداد والفواتير بدقة تامة.</p>
+        </div>
+
+        <div class="feature-card">
+          <span class="feature-num">03</span>
+          <h3>إدارة المشتريات والموردين والمصروفات</h3>
+          <p>تابع كميات الشراء، مستحقات الموردين، والمصروفات اليومية لتعرف صافي ربحك الحقيقي كل يوم.</p>
+        </div>
+
+        <div class="feature-card">
+          <span class="feature-num">04</span>
+          <h3>كشوفات حساب PDF احترافية</h3>
+          <p>أنشئ كشف حساب أو تقرير مالي بصيغة PDF عربية أنيقة وشاركه مباشرة عبر الواتساب أو اطبعه.</p>
+        </div>
+
+        <div class="feature-card">
+          <span class="feature-num">05</span>
+          <h3>أمان ونسخ احتياطي</h3>
+          <p>بياناتك تبقى على جهازك بقاعدة بيانات محلية، مع إمكانية أخذ نسخة احتياطية واستعادتها في أي وقت.</p>
+        </div>
+
+        <div class="feature-card">
+          <span class="feature-num">06</span>
+          <h3>تحديثات ذكية ومستمرة</h3>
+          <p>التحسينات الجديدة تصلك تلقائياً داخل التطبيق دون الحاجة لإعادة البحث عن روابط تحميل كل مرة.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- أقسام التطبيق -->
+    <section class="card">
+      <div class="section-head">
+        <h2>تصفّح قدرات التطبيق</h2>
+        <p>اضغط على أي قسم لمعرفة تفاصيله</p>
+      </div>
+
+      <div class="tabs-bar">
+        <button class="tab-btn active" onclick="selectTab('sales', this)">المبيعات والمشتريات</button>
+        <button class="tab-btn" onclick="selectTab('people', this)">العملاء والموردين</button>
+        <button class="tab-btn" onclick="selectTab('reports', this)">التقارير والـ PDF</button>
+        <button class="tab-btn" onclick="selectTab('backup', this)">الحماية والنسخ الاحتياطي</button>
+      </div>
+
+      <div id="tab-panel" class="tab-panel">
+        <h3>إدارة المبيعات والمشتريات بوضوح</h3>
+        <p>سجّل كل عملية بيع أو شراء (نقداً أو آجلاً أو مختلطاً) واربطها بالمورد أو العميل والمصروفات المرتبطة بها، مع تتبع فوري لحركة السوق اليومية من شاشة واحدة.</p>
+      </div>
+    </section>
+
+    <!-- خطوات التثبيت -->
+    <section id="install-steps" class="card">
+      <div class="section-head">
+        <h2>طريقة التثبيت في 3 خطوات</h2>
+        <p>تستغرق العملية أقل من دقيقة واحدة على أي هاتف أندرويد</p>
+      </div>
+
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-num">1</div>
+          <h3>حمّل ملف التطبيق</h3>
+          <p>اضغط على زر «تحميل للأندرويد (APK)» وانتظر اكتمال التنزيل.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">2</div>
+          <h3>اسمح بالتثبيت</h3>
+          <p>عند فتح الملف، إذا طلب الهاتف الإذن اختر «السماح من هذا المصدر».</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">3</div>
+          <h3>ابدأ العمل فوراً</h3>
+          <p>اضغط «تثبيت» ثم افتح مقوت برو وابدأ بتنظيم حساباتك مباشرة.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- دعوة أخيرة للتحميل والتذييل -->
+    <footer class="card footer-card">
+      <h2>جاهز لترتيب حساباتك وتوفير وقتك؟</h2>
+      <p>حمّل أحدث نسخة من تطبيق مقوت برو الآن وابدأ تجربة إدارة أسهل وأدق</p>
+
+      <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:12px;">
+        <a id="footer-download-btn" href="https://github.com/AhmedBIT-dotcom/maqawet-pro-releases/releases/latest" class="btn btn-primary btn-lg">
+          تحميل مقوت برو الآن (APK)
+        </a>
+        <a href="https://wa.me/967712785191?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%20%D9%85%D9%82%D9%88%D8%AA%20%D8%A8%D8%B1%D9%88"
+           target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+          تواصل واتساب: 967712785191+
+        </a>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 مقوت برو (Maqawet Pro) — جميع الحقوق محفوظة</span>
+        <button class="stats-link" onclick="openStatsModal()">إحصائيات التحميل والإصدارات</button>
+      </div>
+    </footer>
+  </div>
+
+  <!-- نافذة إحصائيات التحميل للمطور -->
+  <div id="stats-modal" class="modal-backdrop" onclick="if(event.target === this) closeStatsModal()">
+    <div class="modal">
+      <div class="modal-head">
+        <h3>إحصائيات التحميل والإصدارات</h3>
+        <button class="close-btn" onclick="closeStatsModal()" aria-label="إغلاق">×</button>
+      </div>
+      <div id="stats-body">
+        <p style="font-size:0.9rem; color:var(--muted);">جاري جلب الإحصائيات من GitHub Releases...</p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const GITHUB_REPO = 'AhmedBIT-dotcom/maqawet-pro-releases';
+
+    const tabsData = {
+      sales: {
+        title: 'إدارة المبيعات والمشتريات بوضوح',
+        desc: 'سجّل كل عملية بيع أو شراء (نقداً أو آجلاً أو مختلطاً) واربطها بالمورد أو العميل والمصروفات المرتبطة بها، مع تتبع فوري لحركة السوق اليومية من شاشة واحدة.'
+      },
+      people: {
+        title: 'سجل متكامل للعملاء والموردين',
+        desc: 'اعرف فوراً كم لك عند كل عميل وكم عليك للموردين، وسجّل الدفعات والسداد الجزئي أو الكلي مع كشف حركات واضح.'
+      },
+      reports: {
+        title: 'تقارير مالية وكشوفات PDF بلمسة زر',
+        desc: 'تخلص من الحسابات اليدوية آخر اليوم؛ استخرج تقارير الأرباح والمصروفات وكشوفات الحساب بصيغة PDF جاهزة للطباعة أو الإرسال عبر الواتساب.'
+      },
+      backup: {
+        title: 'حماية بياناتك ونسخ احتياطي موثوق',
+        desc: 'نظام حماية مدمج مع نسخ احتياطي واستعادة آمنة لقاعدة البيانات، بالإضافة إلى ميزة التحديثات الذكية التي تصلك تلقائياً.'
+      }
+    };
+
+    function selectTab(key, btn) {
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const item = tabsData[key];
+      document.getElementById('tab-panel').innerHTML =
+        '<h3>' + item.title + '</h3><p>' + item.desc + '</p>';
+    }
+
+    function formatBytes(bytes) {
+      if (!bytes || bytes <= 0) return 'غير محدد';
+      return (bytes / (1024 * 1024)).toFixed(1) + ' MB';
+    }
+
+    async function loadLatestRelease() {
+      try {
+        const res = await fetch('https://api.github.com/repos/' + GITHUB_REPO + '/releases');
+        if (!res.ok) throw new Error('No releases');
+        const releases = await res.json();
+        if (!Array.isArray(releases) || releases.length === 0) {
+          document.getElementById('meta-size').textContent = 'قيد التجهيز';
+          return;
+        }
+
+        let totalDownloads = 0;
+        releases.forEach(rel => {
+          (rel.assets || []).forEach(a => {
+            if ((a.name || '').toLowerCase().endsWith('.apk')) {
+              totalDownloads += (a.download_count || 0);
+            }
+          });
+        });
+
+        const latest = releases[0];
+        const apkAsset = (latest.assets || []).find(a => (a.name || '').toLowerCase().endsWith('.apk'));
+        const versionText = latest.tag_name || latest.name || 'v2.0.0';
+
+        document.getElementById('hero-version-pill').textContent = 'الإصدار ' + versionText + ' الرسمي';
+        document.getElementById('meta-version').textContent = versionText;
+
+        if (apkAsset) {
+          const url = apkAsset.browser_download_url;
+          document.getElementById('nav-download-btn').href = url;
+          document.getElementById('hero-download-btn').href = url;
+          document.getElementById('footer-download-btn').href = url;
+          document.getElementById('meta-size').textContent = formatBytes(apkAsset.size);
+        } else {
+          document.getElementById('meta-size').textContent = 'متاح عبر صفحة الإصدارات';
+        }
+
+        if (totalDownloads > 0) {
+          document.getElementById('meta-downloads').textContent = totalDownloads.toLocaleString('en-US');
+          document.getElementById('meta-downloads-wrap').style.display = 'inline';
+        }
+      } catch (e) {
+        document.getElementById('meta-size').textContent = 'تحميل مباشر APK';
+      }
+    }
+
+    async function openStatsModal() {
+      document.getElementById('stats-modal').classList.add('open');
+      const body = document.getElementById('stats-body');
+      body.innerHTML = '<p style="font-size:0.9rem; color:var(--muted);">جاري جلب الإحصائيات من GitHub Releases...</p>';
+
+      try {
+        const res = await fetch('https://api.github.com/repos/' + GITHUB_REPO + '/releases');
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        const releases = await res.json();
+
+        if (!Array.isArray(releases) || releases.length === 0) {
+          body.innerHTML = '<p style="font-size:0.9rem; color:var(--muted);">لا توجد إصدارات منشورة بعد في هذا المستودع.</p>';
+          return;
+        }
+
+        let total = 0;
+        let rowsHtml = '';
+        releases.forEach(rel => {
+          const apks = (rel.assets || []).filter(a => (a.name || '').toLowerCase().endsWith('.apk'));
+          apks.forEach(apk => {
+            const count = apk.download_count || 0;
+            total += count;
+            const dateStr = rel.published_at ? new Date(rel.published_at).toLocaleDateString('ar-YE') : '';
+            rowsHtml +=
+              '<div class="stats-row">' +
+                '<div><strong>' + (rel.tag_name || rel.name) + '</strong><div style="font-size:0.75rem; color:var(--muted);">' + apk.name + ' • ' + formatBytes(apk.size) + (dateStr ? ' • ' + dateStr : '') + '</div></div>' +
+                '<div style="font-weight:800; color:var(--primary);">' + count.toLocaleString('en-US') + ' تحميل</div>' +
+              '</div>';
+          });
+        });
+
+        if (!rowsHtml) {
+          rowsHtml = '<p style="font-size:0.88rem; color:var(--muted);">توجد إصدارات لكن لم يُرفق بها ملف APK بعد.</p>';
+        }
+
+        body.innerHTML =
+          '<div class="stats-summary"><span>إجمالي عمليات التحميل</span><strong>' + total.toLocaleString('en-US') + '</strong></div>' +
+          rowsHtml;
+      } catch (err) {
+        body.innerHTML = '<p style="font-size:0.88rem; color:#b91c1c;">تعذر جلب الإحصائيات حالياً. تأكد من وجود إنترنت ومن نشر إصدار واحد على الأقل.</p>';
+      }
+    }
+
+    function closeStatsModal() {
+      document.getElementById('stats-modal').classList.remove('open');
+    }
+
+    loadLatestRelease();
+    if (new URLSearchParams(window.location.search).get('stats') === '1') {
+      openStatsModal();
+    }
+  </script>
+</body>
+</html>
